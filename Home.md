@@ -1,1 +1,5 @@
-Welcome to the DMML wiki! The goal of this wiki is to help DMMLers to document lab assets, procedures, and network information so that it is more transparent and accessible. 
+Welcome to the DMML wiki! The goal of this wiki is to help DMMLers to document lab assets, procedures, and network information so that it is more transparent and accessible, especially for new students. 
+
+* Assets and GPUs
+
+
