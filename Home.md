@@ -2,7 +2,7 @@ Welcome to the DMML wiki! The goal of this wiki is to help DMMLers to document l
 
 * [Assets and GPUs](https://github.com/DMML-ASU/DMML/wiki/Assets-and-GPUs)
 * [DMML Library](https://github.com/DMML-ASU/DMML/wiki/Library)
-* [Reduced Course Load and Continuing Registration]()
+* [Reduced Course Load and Continuing Registration](https://github.com/DMML-ASU/DMML/wiki/Continuing-Registration)
 * [Printing in Lab](https://github.com/DMML-ASU/DMML/wiki/Print)
 * [DMML Reading List](https://github.com/DMML-ASU/DMML-Reading-List)
 * [DMML Website](https://dmml.asu.edu/)
