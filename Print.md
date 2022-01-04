@@ -23,11 +23,19 @@ To set up the printer for your personal windows or mac laptops, please follow th
 10. Click “Add”
 
 
+#### Linux:
+Please submit a ticket to IT @ (http://links.asu.edu/SCAIIT/)
+
+
 | Floor | Location | Printer Name | IP Address | Windows | Mac |
-| 5 | Next to Cube 583 | Dell B5460dn | 10.218.104.36 | Click here | Click here |
-| 5 | Next to Cube 511 | Dell B5460dn | 10.218.104.37 | Click here | Click here |
-| 4 | Next to Cube 493 | Dell B5460dn | 10.218.104.33 | Click here | Click here |
-| 4 | Next to Cube 435 | Dell B5460dn | 10.218.104.34 | Click here | Click here |
-| 4 | Next to Kitchen | Dell B5460dn | 10.218.104.35 | Click here | Click here |
-| 3 | Next to Office 312 | Dell B5460dn | 10.218.104.32 | Click here | Click here |
-| M | Next to Office M1-40 | Dell B5465dnf | 10.218.104.31 | Click here | Click here |
+| :-------: | :-------: | :-------: | :-------: | :-------: | :-------: |
+| 5 | Next to Cube 583 | Dell B5460dn | 10.218.104.36 | [Click here](http://downloads.dell.com/FOLDER03376231M/1/Dell_Printer_Driver_v2_UD1_PCL_XL_A00.zip) | [Click here](http://downloads.dell.com/FOLDER02718027M/1/5460%20Print%20driver.zip) |
+| 5 | Next to Cube 511 | Dell B5460dn | 10.218.104.37 | [Click here](http://downloads.dell.com/FOLDER03376231M/1/Dell_Printer_Driver_v2_UD1_PCL_XL_A00.zip) | [Click here](http://downloads.dell.com/FOLDER02718027M/1/5460%20Print%20driver.zip) |
+| 4 | Next to Cube 493 | Dell B5460dn | 10.218.104.33 | [Click here](http://downloads.dell.com/FOLDER03376231M/1/Dell_Printer_Driver_v2_UD1_PCL_XL_A00.zip) | [Click here](http://downloads.dell.com/FOLDER02718027M/1/5460%20Print%20driver.zip) |
+| 4 | Next to Cube 435 | Dell B5460dn | 10.218.104.34 | [Click here](http://downloads.dell.com/FOLDER03376231M/1/Dell_Printer_Driver_v2_UD1_PCL_XL_A00.zip) | [Click here](http://downloads.dell.com/FOLDER02718027M/1/5460%20Print%20driver.zip) |
+| 4 | Next to Kitchen | Dell B5460dn | 10.218.104.35 | [Click here](http://downloads.dell.com/FOLDER03376231M/1/Dell_Printer_Driver_v2_UD1_PCL_XL_A00.zip) | [Click here](http://downloads.dell.com/FOLDER02718027M/1/5460%20Print%20driver.zip) |
+| 3 | Next to Office 312 | Dell B5460dn | 10.218.104.32 | [Click here](http://downloads.dell.com/FOLDER03376231M/1/Dell_Printer_Driver_v2_UD1_PCL_XL_A00.zip) | [Click here](http://downloads.dell.com/FOLDER02718027M/1/5460%20Print%20driver.zip) |
+| M | Next to Office M1-40 | Dell B5465dnf | 10.218.104.31 | [Click here](http://downloads.dell.com/FOLDER03376231M/1/Dell_Printer_Driver_v2_UD1_PCL_XL_A00.zip) | [Click here](http://downloads.dell.com/FOLDER02745782M/1/B5465%20Print_Scan%20drivers.zip) |
+
+
+If you need assistance installing the new printers, please submit a ticket request to SCAI IT:  (http://links.asu.edu/SCAIIT/)
