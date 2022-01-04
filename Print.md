@@ -1,6 +1,6 @@
 To set up the printer for your personal windows or mac laptops, please follow the following steps:
 
-#### Windows:
+#### Windows
 1. Open the control panel and select Devices and Printers
 2. Select “Add a printer”
 3. Select “The printer that I want isn’t listed”
@@ -10,7 +10,7 @@ To set up the printer for your personal windows or mac laptops, please follow th
 
  
 
-#### Mac:
+#### Mac
 1. Open System Preferences
 2. Click “Printers & Scanners”
 3. Click on the (+) icon in the bottom left corner of the window
@@ -23,7 +23,7 @@ To set up the printer for your personal windows or mac laptops, please follow th
 10. Click “Add”
 
 
-#### Linux:
+#### Linux
 Please submit a ticket to IT @ (http://links.asu.edu/SCAIIT/)
 
 
@@ -38,4 +38,4 @@ Please submit a ticket to IT @ (http://links.asu.edu/SCAIIT/)
 | M | Next to Office M1-40 | Dell B5465dnf | 10.218.104.31 | [Click here](http://downloads.dell.com/FOLDER03376231M/1/Dell_Printer_Driver_v2_UD1_PCL_XL_A00.zip) | [Click here](http://downloads.dell.com/FOLDER02745782M/1/B5465%20Print_Scan%20drivers.zip) |
 
 
-If you need assistance installing the new printers, please submit a ticket request to SCAI IT:  (http://links.asu.edu/SCAIIT/)
+**If you need assistance installing the new printers, please submit a ticket request to SCAI IT:  (http://links.asu.edu/SCAIIT/)**
