@@ -7,5 +7,6 @@ Welcome to the DMML wiki! The goal of this wiki is to help DMMLers to document l
 * [Printing in Lab](https://github.com/DMML-ASU/DMML/wiki/Print)
 * [DMML Reading List](https://github.com/DMML-ASU/DMML-Reading-List)
 * [DMML Website](https://dmml.asu.edu/)
+* [Patent Request](https://github.com/DMML-ASU/DMML/wiki/Patent-Request)
 
 
