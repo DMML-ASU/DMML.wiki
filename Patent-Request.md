@@ -1,0 +1,1 @@
+You can submit your request [here](https://www.skysonginnovations.com/submit-innovation/). Please see this [sample](https://github.com/DMML-ASU/DMML/raw/main/IP%20Disclosure%20Sample%20Form.pdf) for filling out the form.
