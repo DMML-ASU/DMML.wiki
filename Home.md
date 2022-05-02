@@ -8,5 +8,5 @@ Welcome to the DMML wiki! The goal of this wiki is to help DMMLers to document l
 * [DMML Reading List](https://github.com/DMML-ASU/DMML-Reading-List)
 * [DMML Website](https://dmml.asu.edu/)
 * [Patent Request](https://github.com/DMML-ASU/DMML/wiki/Patent-Request)
-
+* [Mail Room of Bricyard](https://github.com/DMML-ASU/DMML/wiki/Receiving-Package-via-Brickyard-Engineering-Building)
 
