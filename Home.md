@@ -10,4 +10,5 @@ Welcome to the DMML wiki! The goal of this wiki is to help DMMLers to document l
 * [Patent Request](https://github.com/DMML-ASU/DMML/wiki/Patent-Request)
 * [Mail Room of Brickyard](https://github.com/DMML-ASU/DMML/wiki/Receiving-Package-via-Brickyard-Engineering-Building)
 * [Agave Usages](https://github.com/DMML-ASU/DMML/wiki/Agave-Usage)
+* [How to process Travel Grant Applications](https://graduate.asu.edu/current-students/funding-opportunities/awards-and-fellowships/travel-awards)
 
