@@ -2,7 +2,6 @@ Welcome to the DMML wiki! The goal of this wiki is to help DMMLers to document l
 
 * [Assets and GPUs](https://github.com/DMML-ASU/DMML/wiki/Assets-and-GPUs)
 * [DMML Library](https://github.com/DMML-ASU/DMML/wiki/Library)
-* [How to borrow a book in the lab](https://drive.google.com/u/0/open?id=1_lIn_h9N7D6bQ5CZg3fzvI0pshs8G79ImHDQDA72qe8)
 * [Reduced Course Load and Continuing Registration](https://github.com/DMML-ASU/DMML/wiki/Continuing-Registration)
 * [Reimbursement](https://github.com/DMML-ASU/DMML/wiki/Reimbursement)
 * [Printing in Lab](https://github.com/DMML-ASU/DMML/wiki/Print)
