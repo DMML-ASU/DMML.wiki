@@ -13,4 +13,4 @@ Follow the following steps:
 
 > **Note:** All requests must go through [scai.grad.tempe@asu.edu](mailto:scai.grad.tempe@asu.edu).  This includes listing the advisor as "SCAI Graduate Advising" with email: [scai.grad.tempe.@asu.edu](mailto:scai.grad.tempe.@asu.edu).  Do not list any advisor or faculty names.
 
-4. Once you received the Reduced Course Load approval email then you can proceed with the semester.
+4. Once you received the Reduced Course Load approval email, then you can proceed with the semester.
