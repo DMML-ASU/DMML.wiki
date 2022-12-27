@@ -16,4 +16,4 @@ Follow the following steps:
 
 4. Once you received the Reduced Course Load approval email, then you can proceed with the semester.
 
-More info @ [[this link]](https://issc.asu.edu/f-1j-1-students/reduced-load)
+More info @ [this link](https://issc.asu.edu/f-1j-1-students/reduced-load)
