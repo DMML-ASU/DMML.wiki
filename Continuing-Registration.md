@@ -10,6 +10,7 @@ Follow the following steps:
 > * Undergraduate Students: [[this link]](https://issc.asu.edu/student/eforms)
 
 >> The eForm is accessible by clicking on the "F-1/J-1 Student Services" tab.
+>> It is required to finish the RCL quiz first with 80% or more grade. The link to the quiz is provided in the above page.
 
 > **Note:** All requests must go through [scai.grad.tempe@asu.edu](mailto:scai.grad.tempe@asu.edu).  This includes listing the advisor as "SCAI Graduate Advising" with email: [scai.grad.tempe.@asu.edu](mailto:scai.grad.tempe.@asu.edu).  Do not list any advisor or faculty names.
 
