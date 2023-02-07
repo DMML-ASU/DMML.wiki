@@ -12,5 +12,6 @@ Welcome to the DMML wiki! The goal of this wiki is to help DMMLers to document l
 * [Agave Usages](https://github.com/DMML-ASU/DMML/wiki/Agave-Usage)
 * [How to apply for Department Travel Grants](https://graduate.asu.edu/current-students/funding-opportunities/awards-and-fellowships/travel-awards)
 * [Committee Appointment](https://github.com/DMML-ASU/DMML/wiki/Committee-Appointments)
+* DMML Slide Template: [link](https://docs.google.com/presentation/d/1Yv7Z84nEjm-vipHa1P-0o9l_4yrukSjqDY5V7G5RP5U/edit?usp=sharing)
 
 
