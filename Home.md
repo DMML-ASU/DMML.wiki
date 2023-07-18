@@ -15,5 +15,4 @@ Welcome to the DMML wiki! The goal of this wiki is to help DMMLers to document l
 * [Committee Appointment](https://github.com/DMML-ASU/DMML/wiki/Committee-Appointments)
 * [Graduation](https://github.com/DMML-ASU/DMML/wiki/Graduation)
 * DMML Slides Template: [link](https://docs.google.com/presentation/d/1Yv7Z84nEjm-vipHa1P-0o9l_4yrukSjqDY5V7G5RP5U/edit?usp=sharing)
-
-
+* SCAI conference funding: [link]https://github.com/DMML-ASU/DMML/wiki/SCAI-conference-funding)
