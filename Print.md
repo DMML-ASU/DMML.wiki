@@ -29,7 +29,7 @@ Please submit a ticket to IT @ (http://links.asu.edu/SCAIIT/)
 
 | Floor | Location | Printer Name | IP Address | Windows | Mac |
 | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: |
-| 5 | Next to Cube 583 | HP Laser Jet Enterprise M611 | 10.218.104.63 |  |  |
+| 5 | Next to Cube 583 | BYENG 5W | 10.174.148.226 |  |  |
 | ~~5~~ | ~~Next to Cube 583~~ | ~~Dell B5460dn~~ | ~~10.218.104.36~~ | ~~[Click here](http://downloads.dell.com/FOLDER03376231M/1/Dell_Printer_Driver_v2_UD1_PCL_XL_A00.zip)~~ | ~~[Click here](http://downloads.dell.com/FOLDER02718027M/1/5460%20Print%20driver.zip)~~ |
 | 5 | Next to Cube 511 | Dell B5460dn | 10.218.104.37 | [Click here](http://downloads.dell.com/FOLDER03376231M/1/Dell_Printer_Driver_v2_UD1_PCL_XL_A00.zip) | [Click here](http://downloads.dell.com/FOLDER02718027M/1/5460%20Print%20driver.zip) |
 | 4 | Next to Cube 493 | Dell B5460dn | 10.218.104.33 | [Click here](http://downloads.dell.com/FOLDER03376231M/1/Dell_Printer_Driver_v2_UD1_PCL_XL_A00.zip) | [Click here](http://downloads.dell.com/FOLDER02718027M/1/5460%20Print%20driver.zip) |
