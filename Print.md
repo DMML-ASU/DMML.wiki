@@ -24,7 +24,7 @@ To set up the printer for your personal windows or mac laptops, please follow th
 
 
 #### Linux
-Please submit a ticket to IT @ (http://links.asu.edu/SCAIIT/)
+Please submit a ticket to IT @ (http://links.asu.edu/SCAIIT/). We just found out that you should use 22.04 version or higher if you are using Ubuntu because there is no driver for other Ubuntu versions.
 
 
 | Floor | Location | Printer Name | IP Address | Windows | Mac |
