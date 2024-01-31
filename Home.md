@@ -18,4 +18,4 @@ Welcome to the DMML wiki! The goal of this wiki is to help DMMLers to document l
 * [Business Meal reimbursement Form](https://github.com/DMML-ASU/DMML/wiki/Business-Meal-reimbursement-Form-(BMF))
 * [SCAI Room Reservation System](https://app.smartsheet.com/b/form/26272367808d42d3a036da503f64f23a)
 * [SCAI conference funding](https://github.com/DMML-ASU/DMML/wiki/SCAI-conference-funding)
-* [SCAI travelfunding](https://github.com/DMML-ASU/DMML/wiki/SCAI-travel-funding)
+* [SCAI travel funding](https://github.com/DMML-ASU/DMML/wiki/SCAI-travel-funding)
