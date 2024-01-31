@@ -1,0 +1,1 @@
+SCAI Travel Award provides up to $300 toward conference registration fees (there are 4 chances per year), and other fees are not permissible. Please refer to this link https://graduate.asu.edu/current-students/funding-opportunities/awards-and-fellowships/travel-awards
