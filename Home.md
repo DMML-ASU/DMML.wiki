@@ -19,3 +19,4 @@ Welcome to the DMML wiki! The goal of this wiki is to help DMMLers to document l
 * [SCAI Room Reservation System](https://app.smartsheet.com/b/form/26272367808d42d3a036da503f64f23a)
 * [SCAI conference funding](https://github.com/DMML-ASU/DMML/wiki/SCAI-conference-funding)
 * [Graduate College travel grant](https://github.com/DMML-ASU/DMML/wiki/SCAI%E2%80%90travel%E2%80%90funding)
+* [GPSA Individual Travel Grant](https://eoss.asu.edu/gpsa/funding/travel-funding)
