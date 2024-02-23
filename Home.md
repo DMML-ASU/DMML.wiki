@@ -20,4 +20,4 @@ Welcome to the DMML wiki! The goal of this wiki is to help DMMLers to document l
 * [SCAI conference funding](https://github.com/DMML-ASU/DMML/wiki/SCAI-conference-funding)
 * [Graduate College travel grant](https://github.com/DMML-ASU/DMML/wiki/SCAI%E2%80%90travel%E2%80%90funding)
 * [GPSA Individual Travel Grant](https://eoss.asu.edu/gpsa/funding/travel-funding)
-* [Promote your Paper on Social Media Through SCAI] (https://github.com/DMML-ASU/DMML/wiki/Promoting-Your-Paper-through-SCAI)
+* [Promote your Paper on Social Media Through SCAI](https://github.com/DMML-ASU/DMML/wiki/Promoting-Your-Paper-through-SCAI)
