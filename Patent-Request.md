@@ -2,4 +2,4 @@ You can submit your request [here](https://www.skysonginnovations.com/submit-inn
 
 Sample 1 refers to the documentation of a paper that has just been submitted. At this stage, there is no acknowledgment of grants, and the paper has not been uploaded anywhere, including arXiv.
 
-Sample 2 refers to the documentation of a paper that has been accepted at a conference. In this case, a preprint of the paper is uploaded on arXiv publicly before its official publication and includes acknowledgments.
+Sample 2 refers to the documentation of a paper that has been accepted at a conference. In this case, a preprint of the paper was uploaded on arXiv publicly before its official publication and the preprint included acknowledgments for the grant.
