@@ -1,0 +1,14 @@
+## Poster Template
+
+:link: [link](https://docs.google.com/presentation/d/15eWVxacb2u8JzFqRbUjoOA6mn6RUfMe9F_2xutbyB8k/edit?usp=sharing)
+
+## Poster Printing
+
+Fedex, UPS, Staples
+* Local & Same day pickup
+* Size are limited
+* Paper poster only
+
+PosterSmith
+* Online [link](https://postersmith.com/ )
+* Fabric poster printing , free 2-day delivery, same-day delivery with additional costs.
