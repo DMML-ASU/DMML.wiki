@@ -1,6 +1,9 @@
-## Poster Template
+## Event Poster
+Template: [:link:](https://docs.google.com/presentation/d/1dlYv4xi0MSD9zRVAQ-DpBSr_f0IIV6Uk/edit?usp=sharing&ouid=106866319923765395284&rtpof=true&sd=true)
 
-:link: [link](https://docs.google.com/presentation/d/15eWVxacb2u8JzFqRbUjoOA6mn6RUfMe9F_2xutbyB8k/edit?usp=sharing)
+## Academic Poster 
+
+Template: [:link:](https://docs.google.com/presentation/d/15eWVxacb2u8JzFqRbUjoOA6mn6RUfMe9F_2xutbyB8k/edit?usp=sharing)
 
 ## Poster Printing
 SCAI offers free printing
