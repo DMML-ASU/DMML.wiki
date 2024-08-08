@@ -11,6 +11,6 @@ Fedex, UPS, Staples
 * Size are limited
 * Paper poster only
 
-PosterSmith
-* Online [link](https://postersmith.com/ )
+PosterSmith [link](https://postersmith.com/)
+* Online
 * Fabric poster printing , free 2-day delivery, same-day delivery with additional costs.
