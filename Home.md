@@ -23,3 +23,9 @@ Welcome to the DMML wiki! The goal of this wiki is to help DMMLers to document l
 * [GPSA Individual Travel Grant](https://eoss.asu.edu/gpsa/funding/travel-funding)
 * [Promote your Paper on Social Media Through SCAI](https://github.com/DMML-ASU/DMML/wiki/Promoting-Your-Paper-through-SCAI)
 * [Making Posters](https://github.com/DMML-ASU/DMML/wiki/Poster)
+
+# Industry Grants/Fellowships
+* [Amazon Research Awards](https://www.amazon.science/research-awards)
+* [Google Academic Research Awards](https://research.google/programs-and-events/google-academic-research-awards/)
+* [Google PhD fellowship program](https://research.google/programs-and-events/phd-fellowship/)
+* [NVIDIA Graduate Fellowship Program](https://research.nvidia.com/graduate-fellowships)
