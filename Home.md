@@ -1,5 +1,6 @@
 Welcome to the DMML wiki! The goal of this wiki is to help DMMLers to document lab assets, procedures, and network information so that it is more transparent and accessible, especially for new students. 
 
+* [SCAI Forms - Course Permission | CPT Process | Thesis/Dissertation](https://sites.google.com/asu.edu/scaigraduateprogramresources/forms-procedures)
 * [Assets and GPUs](https://github.com/DMML-ASU/DMML/wiki/Assets-and-GPUs)
 * [DMML Library](https://github.com/DMML-ASU/DMML/wiki/Library)
 * [Reduced Course Load and Continuing Registration](https://github.com/DMML-ASU/DMML/wiki/Continuing-Registration)
