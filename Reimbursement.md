@@ -1,6 +1,7 @@
 ## Travel and purchasing [🚧 WIP]
 
 Purchase: Margo Cabrera: mcabrera@asu.edu
+
 Travel: Mark Cumpston: mark.cumpston@asu.edu
 
 ## Meal Reimbursement
