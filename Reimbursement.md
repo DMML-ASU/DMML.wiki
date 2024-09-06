@@ -1,4 +1,4 @@
-## Travel and purchasing [🚧 WIP]
+## Travel and Purchase [🚧 WIP]
 
 Purchase: Margo Cabrera: mcabrera@asu.edu
 
