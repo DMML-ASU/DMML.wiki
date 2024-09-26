@@ -1,3 +1,3 @@
-SCAI helps to promote your work accepted to a conference/journal through their social media.
+SCAI helps promote your work through their newsroom. If you have accepted papers, please email kelly.devos@asu.edu with a brief introduction to the paper and the venue for publication.
 
-Please email kelly.devos@asu.edu with your paper and the venue for the publication.
+Example: https://scai.engineering.asu.edu/news/conference-connection-scai-heads-to-sdm24/
