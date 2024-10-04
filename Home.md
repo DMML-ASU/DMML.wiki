@@ -1,5 +1,11 @@
 Welcome to the DMML wiki! The goal of this wiki is to help DMMLers to document lab assets, procedures, and network information so that it is more transparent and accessible, especially for new students. 
 
+# Only in DMML
+* [DMML Slides Template](https://docs.google.com/presentation/d/1Yv7Z84nEjm-vipHa1P-0o9l_4yrukSjqDY5V7G5RP5U/edit?usp=sharing)
+* [DMML Library](https://github.com/DMML-ASU/DMML/wiki/Library)
+* [DMML Reading List](https://github.com/DMML-ASU/DMML-Reading-List)
+* [DMML Website](https://dmml.asu.edu/)
+
 # Survive at Brickyard
 * [Printing in Lab](https://github.com/DMML-ASU/DMML/wiki/Print)
 * [Mail Room of Brickyard](https://github.com/DMML-ASU/DMML/wiki/Receiving-Package-via-Brickyard-Engineering-Building)
@@ -13,12 +19,6 @@ Welcome to the DMML wiki! The goal of this wiki is to help DMMLers to document l
 * [SCAI Forms - Course Permission | CPT Process | Thesis/Dissertation](https://sites.google.com/asu.edu/scaigraduateprogramresources/forms-procedures)
 * [Reduced Course Load and Continuing Registration](https://github.com/DMML-ASU/DMML/wiki/Continuing-Registration)
 * [Graduation](https://github.com/DMML-ASU/DMML/wiki/Graduation)
-
-# Only in DMML
-* [DMML Slides Template](https://docs.google.com/presentation/d/1Yv7Z84nEjm-vipHa1P-0o9l_4yrukSjqDY5V7G5RP5U/edit?usp=sharing)
-* [DMML Library](https://github.com/DMML-ASU/DMML/wiki/Library)
-* [DMML Reading List](https://github.com/DMML-ASU/DMML-Reading-List)
-* [DMML Website](https://dmml.asu.edu/)
 
 # Research Excellence
 * [Promote your Paper on Social Media Through SCAI](https://github.com/DMML-ASU/DMML/wiki/Promoting-Your-Paper-through-SCAI)
