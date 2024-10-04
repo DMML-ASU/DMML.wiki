@@ -6,8 +6,8 @@ Welcome to the DMML wiki! The goal of this wiki is to help DMMLers to document l
 * [SCAI Room Reservation System](https://app.smartsheet.com/b/form/26272367808d42d3a036da503f64f23a)
 
 # Reimbursement
-* [Business Meal reimbursement Form](https://github.com/DMML-ASU/DMML/wiki/Business-Meal-reimbursement-Form-(BMF))
 * [Reimbursement](https://github.com/DMML-ASU/DMML/wiki/Reimbursement)
+* [Business Meal reimbursement Form](https://github.com/DMML-ASU/DMML/wiki/Business-Meal-reimbursement-Form-(BMF))
 
 # Academic Paperwork
 * [SCAI Forms - Course Permission | CPT Process | Thesis/Dissertation](https://sites.google.com/asu.edu/scaigraduateprogramresources/forms-procedures)
@@ -20,7 +20,7 @@ Welcome to the DMML wiki! The goal of this wiki is to help DMMLers to document l
 * [DMML Reading List](https://github.com/DMML-ASU/DMML-Reading-List)
 * [DMML Website](https://dmml.asu.edu/)
 
-# Excel in Research
+# Research Excellence
 * [Promote your Paper on Social Media Through SCAI](https://github.com/DMML-ASU/DMML/wiki/Promoting-Your-Paper-through-SCAI)
 * [Patent Request](https://github.com/DMML-ASU/DMML/wiki/Patent-Request)
 
