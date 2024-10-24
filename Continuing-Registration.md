@@ -2,7 +2,7 @@ If you are done with all your required program credits including your dissertati
 
 Follow the following steps:
 
-1. Request for course permission for CSE/CEN 795 (Continuing Registration Credit) by filling [this form](https://drive.google.com/file/d/17XVeXfCg3Jfnx48ywpUwVARQQp4ymOVj/view) and submitting it to [this page](https://fultonapps.asu.edu/override/). Three documents need to be attached: the form, Dr. Liu's approval, and your transcript
+1. Request for course permission for CSE/CEN 795 (Continuing Registration Credit) by filling [this form](https://drive.google.com/file/d/17XVeXfCg3Jfnx48ywpUwVARQQp4ymOVj/view) and submitting it to [this page](https://fultonapps.asu.edu/override/). Three documents are required to be attached: the course request form, Dr. Liu's approval, and your transcript
 2. After approval, register for 1 credit of CSE/CEN 795 in your myasu semester registration.
 3. Submit the Reduced Course Load (RCL) eForm via the ISSC eForm Portal.
 
