@@ -1,8 +1,8 @@
 ## Travel and Purchase [🚧 WIP]
 
-Purchase: Margo Cabrera: mcabrera@asu.edu
+Purchase: Arthur Sainz: Arthur.Sainz@asu.edu
 
-Travel: Arthur Sainz: Arthur.Sainz@asu.edu, Mark Cumpston: mark.cumpston@asu.edu
+Travel: Mark Cumpston: mark.cumpston@asu.edu
 
 ## Meal Reimbursement
 
