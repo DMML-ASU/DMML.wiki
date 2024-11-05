@@ -2,7 +2,7 @@
 
 Purchase: Margo Cabrera: mcabrera@asu.edu
 
-Travel: Mark Cumpston: mark.cumpston@asu.edu
+Travel: Arthur Sainz: Arthur.Sainz@asu.edu, Mark Cumpston: mark.cumpston@asu.edu
 
 ## Meal Reimbursement
 
