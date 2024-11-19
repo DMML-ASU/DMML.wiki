@@ -1,8 +1,7 @@
 ## Travel and Purchase [🚧 WIP]
 
-Purchase: Cileen Turner <Cileen.Turner@asu.edu>, or Arthur Sainz: Arthur.Sainz@asu.edu
+Cileen Turner <Cileen.Turner@asu.edu>
 
-Travel: Mark Cumpston: mark.cumpston@asu.edu
 
 ## Meal Reimbursement
 
