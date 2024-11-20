@@ -19,7 +19,8 @@ Welcome to the DMML wiki! The goal of this wiki is to help DMMLers to document l
 # Academic Paperwork
 * [SCAI Forms - Course Permission | CPT Process | Thesis/Dissertation](https://sites.google.com/asu.edu/scaigraduateprogramresources/forms-procedures)
 * [Reduced Course Load and Continuing Registration](https://github.com/DMML-ASU/DMML/wiki/Continuing-Registration)
-* [Graduation](https://github.com/DMML-ASU/DMML/wiki/Graduation)
+* [Graduation](https://github.com/DMML-ASU/DMML/wiki/Graduation) 
+* [Proposal Defense and Comprehensive Exam](https://github.com/DMML-ASU/DMML/wiki/Dissertation-Proposal-Defense)
 
 # Research Excellence
 * [Promote your Paper on Social Media Through SCAI](https://github.com/DMML-ASU/DMML/wiki/Promoting-Your-Paper-through-SCAI)
