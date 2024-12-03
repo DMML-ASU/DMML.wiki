@@ -1,8 +1,9 @@
-## Travel and Purchase [🚧 WIP]
+## Travel and Purchase
 
-Cileen Turner <Cileen.Turner@asu.edu>
-
+Follow this [document](https://docs.google.com/document/d/1NxTpbJ9m1EAaGTc7rTegwtXdgLfjkcYu4U2w4PTadU8/edit?tab=t.szxwk3j7xp75)
 
 ## Meal Reimbursement
 
-Follow this [document](https://docs.google.com/document/d/1NxTpbJ9m1EAaGTc7rTegwtXdgLfjkcYu4U2w4PTadU8/edit?usp=sharing).
+Follow this [document](https://docs.google.com/document/d/1NxTpbJ9m1EAaGTc7rTegwtXdgLfjkcYu4U2w4PTadU8/edit?tab=t.0).
+
+Business operator: Cileen Turner <Cileen.Turner@asu.edu>
