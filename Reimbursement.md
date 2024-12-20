@@ -6,4 +6,4 @@ Follow this [document](https://docs.google.com/document/d/1NxTpbJ9m1EAaGTc7rTegw
 
 Follow this [document](https://docs.google.com/document/d/1NxTpbJ9m1EAaGTc7rTegwtXdgLfjkcYu4U2w4PTadU8/edit?tab=t.0).
 
-Business operator: Cileen Turner <Cileen.Turner@asu.edu>
+Business operator: Ratrri Gomes <rmgomes@mainex1.asu.edu>
