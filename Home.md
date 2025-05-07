@@ -3,6 +3,7 @@ Welcome to the DMML wiki! The goal of this wiki is to help DMMLers to document l
 # Only in DMML
 * [How to spend your first day at DMML?](https://docs.google.com/document/d/1lfhxBC24l7gsDq0fuzQ7Yrj4TlVCK8owleW-dSSRdmc/edit?usp=sharing)
 * [DMML Slides Template](https://docs.google.com/presentation/d/1Yv7Z84nEjm-vipHa1P-0o9l_4yrukSjqDY5V7G5RP5U/edit?usp=sharing)
+* [DMML LaTeX Template](https://www.overleaf.com/3371521969pvhrykyhycmq#8d1f62)
 * [DMML Library](https://github.com/DMML-ASU/DMML/wiki/Library)
 * [DMML Reading List](https://github.com/DMML-ASU/DMML-Reading-List)
 * [DMML Website](https://dmml.asu.edu/)
