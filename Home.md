@@ -7,6 +7,7 @@ Welcome to the DMML wiki! The goal of this wiki is to help DMMLers to document l
 * [DMML Library](https://github.com/DMML-ASU/DMML/wiki/Library)
 * [DMML Reading List](https://github.com/DMML-ASU/DMML-Reading-List)
 * [DMML Website](https://dmml.asu.edu/)
+* [DMML poster template](https://docs.google.com/presentation/d/1ZZmGAczrS_pI5siUlhqRHPFjfIsrtQVbCjTALiqCy14/edit?usp=sharing)
 
 # Survive at Brickyard
 * [Printing in Lab](https://github.com/DMML-ASU/DMML/wiki/Print)
