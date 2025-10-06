@@ -8,14 +8,14 @@
 
 
 SCAI
-Christina Sebring (Manager Lead, Grad)
-Monica Dungan (HR Specialist Sr)
-├── ENGR Academic & Student Affrs
-│   └── Karen Lund (Administrative Specialist)
-│       └── Gabriella Beltran (Specialist, Scholarships and Fellowships)
-└── GC Student Funding and Business Operations
-    └── Lesley Chamberlain (Specialist, Fellowships and Funding)
-        └── GC Fellowship (GCfellowships@asu.edu)
+Christina Sebring (Manager Lead, Grad) \
+Monica Dungan (HR Specialist Sr)\
+├── ENGR Academic & Student Affrs\
+│   └── Karen Lund (Administrative Specialist)\
+│       └── Gabriella Beltran (Specialist, Scholarships and Fellowships)\
+└── GC Student Funding and Business Operations\
+    └── Lesley Chamberlain (Specialist, Fellowships and Funding)\
+        └── GC Fellowship (GCfellowships@asu.edu)\
 
 [Fulton Fellowships](https://students.engineering.asu.edu/graduate/fellowships-funding/available-fellowships/)
 [Fellowship Search](https://fultonapps.asu.edu/fellowship/)
