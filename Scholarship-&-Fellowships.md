@@ -15,7 +15,7 @@ Monica Dungan (HR Specialist Sr)\
 │       └── Gabriella Beltran (Specialist, Scholarships and Fellowships)\
 └── GC Student Funding and Business Operations\
     └── Lesley Chamberlain (Specialist, Fellowships and Funding)\
-        └── GC Fellowship (GCfellowships@asu.edu)\
+    └── GC Fellowship (GCfellowships@asu.edu)\
 
 [Fulton Fellowships](https://students.engineering.asu.edu/graduate/fellowships-funding/available-fellowships/)
 [Fellowship Search](https://fultonapps.asu.edu/fellowship/)
