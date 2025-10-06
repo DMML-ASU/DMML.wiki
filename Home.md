@@ -37,7 +37,9 @@ Welcome to the DMML wiki! The goal of this wiki is to help DMMLers to document l
 * [Making Posters](https://github.com/DMML-ASU/DMML/wiki/Poster)
 * [MY ASU TRIP Important Notes](https://docs.google.com/document/d/1izZr0BZ4-qTVPAmsjTQlUaNrMryQDsQg/edit?usp=sharing&ouid=107231304263709053820&rtpof=true&sd=true)
 
-# Industry Grants/Fellowships
+# Scholarships & Fellowships
+[Guideline and Collections](https://github.com/DMML-ASU/DMML/wiki/Scholarship-&-Fellowships) 
+Some Industry Grants/Fellowships
 * [Amazon Research Awards](https://www.amazon.science/research-awards)
 * [Google Academic Research Awards](https://research.google/programs-and-events/google-academic-research-awards/)
 * [Google PhD fellowship program](https://research.google/programs-and-events/phd-fellowship/)
