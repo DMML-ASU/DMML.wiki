@@ -4,4 +4,6 @@ Sample 1 refers to the documentation of a paper that has just been submitted. At
 
 Sample 2 refers to the documentation of a paper that has been accepted at a conference. In this case, a preprint of the paper was uploaded on arXiv publicly before its official publication and the preprint included acknowledgments for the grant.
 
-For any questions and system to the Patent, please go to https://skysonginnovations.com/submit-innovation/
+For our work, choose Invention Disclosure. The other option is Copyright Disclosure, which is more trademark. See
+
+For any questions and system to the Patent, please go to https://skysonginnovations.com/inventors/intellectual-property-101/
